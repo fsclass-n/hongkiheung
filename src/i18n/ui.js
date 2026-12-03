@@ -8,12 +8,12 @@ export const ui = {
       en: 'Hong Ki-heung | Full-Stack Developer Portfolio',
     },
     description: {
-      ko: '홍기흥의 개발 포트폴리오. React·Spring Boot 풀스택 개발, Python 데이터 분석·RPA, 생성형 AI 활용 역량과 직접 기획·개발·배포한 4개 프로젝트(홈픽, 노마드픽, 픽타이밍)를 소개합니다.',
-      en: 'Portfolio of Hong Ki-heung: full-stack development with React and Spring Boot, Python data analysis and RPA, generative AI, and four deployed projects (Homepick, Nomadpick, Picktiming).',
+      ko: '홍기흥의 개발 포트폴리오. React·Spring Boot 풀스택 개발, Python 데이터 분석·RPA, 생성형 AI 활용 역량과 직접 기획·개발·배포한 3개 프로젝트(파크픽, 무브픽, 레시피픽)를 소개합니다.',
+      en: 'Portfolio of Hong Ki-heung: full-stack development with React and Spring Boot, Python data analysis and RPA, generative AI, and three deployed projects (Parkpick, Movpick, Recipepick).',
     },
     ogDescription: {
-      ko: '기획부터 배포까지 직접 만든 4개 프로젝트. 풀스택 개발 · Python 데이터 분석 · 생성형 AI 활용.',
-      en: 'Four projects built from planning to deployment. Full-stack development, Python data analysis and generative AI.',
+      ko: '기획부터 배포까지 직접 만든 3개 프로젝트. 풀스택 개발 · Python 데이터 분석 · 생성형 AI 활용.',
+      en: 'Three projects built from planning to deployment. Full-stack development, Python data analysis and generative AI.',
     },
   },
 

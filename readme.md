@@ -114,13 +114,11 @@ public/         favicon, OG 이미지, 프로젝트 스크린샷(images/), robot
 | --- | --- |
 | `src/data/education.js` | 학사 졸업 연도 `2020. 2`는 요청에 따라 임의로 넣은 값입니다. |
 | `src/data/education.js` | 심화 과정 `2026. 12`는 오늘 날짜 기준 미래라 화면에 "수료 예정"으로 표시되며, 날짜가 지나면 자동으로 "수료"로 바뀝니다. |
-| `src/data/projects.js` (홈픽) | 홈픽에서 본인이 맡은 역할을 확인하지 못해 `role: null`(미표시)입니다. |
-| `src/data/projects.js` (포트폴리오) | 전용 '프로젝트 소개 페이지'가 없어 GitHub 저장소 링크로 대체했습니다. |
-| `src/data/projects.js` (픽타이밍) | 서비스 2 주소를 요청서의 `douckdns.org`가 아닌 `duckdns.org`로 교정했습니다. 접속 여부를 확인하세요. |
+| `src/data/projects.js` (파크픽·무브픽·레시피픽) | 본인 담당 역할을 확인하지 못해 `role: null`(미표시)이고, 정량 지표도 지어내지 않아 `metrics: null`입니다. |
 | `src/data/profile.js` | 영문 이름 `Hong Ki-heung`은 한글 이름을 로마자로 옮긴 값입니다. 선호하는 표기로 바꾸세요. |
 | `src/data/profile.js` | 전화번호·이메일은 요청서 값 그대로입니다. 실제 값으로 바꿀 때는 `phoneHref`, `emailHref`도 함께 수정하세요. |
 
-프로젝트 기능·기술 설명은 각 서비스와 소개 페이지(`fsclass-n.github.io/*`)에서 확인한 내용만 사용했습니다. 노마드픽의 정량 지표(97.4% 등)는 소개 페이지에 공개된 값입니다.
+프로젝트 기능·기술 설명은 각 서비스와 소개 페이지(`fsclass-n.github.io/*`), 저장소 README에서 확인한 내용만 사용했습니다.
 
 ## 라이선스
 
